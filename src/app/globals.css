@@ -1,0 +1,125 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Inter:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: #FAF7F1;
+    --foreground: #3A2416;
+    --muted: #B8A48A;
+    --accent: #A9782B;
+    --destructive: #dc2626;
+    --border: #E8D8BD;
+    --input: #FFFDF8;
+    --ring: #A9782B;
+    --radius: 0.5rem;
+  }
+
+  * {
+    @apply border-champagne;
+  }
+
+  body {
+    @apply bg-warm-white text-primary-brown font-sans;
+    font-size: 16px;
+    font-feature-settings: "rlig" 1, "calt" 1;
+  }
+
+  /* Responsive text sizes */
+  @media (min-width: 768px) {
+    body {
+      font-size: 17px;
+    }
+  }
+
+  @media (min-width: 1024px) {
+    body {
+      font-size: 18px;
+    }
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-serif text-primary-brown;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-primary-brown text-soft-cream px-6 py-3 rounded-full font-medium hover:bg-dark-espresso transition-colors duration-300 text-base md:text-[17px] lg:text-[18px];
+  }
+
+  .btn-secondary {
+    @apply bg-gold text-soft-cream px-6 py-3 rounded-full font-medium hover:bg-primary-brown transition-colors duration-300 text-base md:text-[17px] lg:text-[18px];
+  }
+
+  .btn-outline {
+    @apply border-2 border-primary-brown text-primary-brown px-6 py-3 rounded-full font-medium hover:bg-primary-brown hover:text-soft-cream transition-colors duration-300 text-base md:text-[17px] lg:text-[18px];
+  }
+
+  .section-padding {
+    @apply py-16 md:py-24;
+  }
+
+  .container-padding {
+    @apply px-6 md:px-12 lg:px-16;
+  }
+
+  .container {
+    @apply mx-auto px-6 md:px-12 lg:px-16;
+    max-width: 1350px !important;
+  }
+
+  .container-about {
+    @apply mx-auto px-6 md:px-12 lg:px-16;
+    max-width: 1350px !important;
+  }
+
+  .elegant-card {
+    @apply bg-soft-cream rounded-2xl shadow-lg p-8 border;
+    border-color: #b8a48a;
+  }
+
+  .gold-accent {
+    @apply text-gold;
+  }
+
+  .taupe-text {
+    @apply text-taupe;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+
+  .animate-fade-in {
+    animation: fadeIn 0.6s ease-in-out;
+  }
+
+  .animate-slide-up {
+    animation: slideUp 0.8s ease-out;
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
