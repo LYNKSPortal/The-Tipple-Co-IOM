@@ -70,8 +70,8 @@ const Footer = () => {
               <div className="space-y-2 text-champagne text-base md:text-[17px] lg:text-[18px]">
                 <p>Isle of Man</p>
                 <p>
-                  <a href="tel:+441624000000" className="hover:text-gold transition-colors">
-                    +44 1624 000000
+                  <a href="tel:+447624369087" className="hover:text-gold transition-colors">
+                    07624 369087
                   </a>
                 </p>
                 <p>
@@ -98,7 +98,7 @@ const Footer = () => {
                   </svg>
                 </a>
                 <a
-                  href="tel:+441624000000"
+                  href="tel:+447624369087"
                   className="w-10 h-10 bg-champagne rounded-full flex items-center justify-center hover:bg-gold transition-colors duration-300"
                   aria-label="Phone"
                 >

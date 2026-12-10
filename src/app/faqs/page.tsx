@@ -229,7 +229,7 @@ export default function FAQs() {
                   Call Us
                 </h3>
                 <p className="text-taupe mb-2">
-                  +44 1624 000000
+                  07624 369087
                 </p>
                 <p className="text-sm text-taupe">
                   Mon-Fri 9am-6pm
@@ -246,7 +246,7 @@ export default function FAQs() {
                   WhatsApp
                 </h3>
                 <p className="text-taupe mb-2">
-                  +44 1624 000000
+                  07624 369087
                 </p>
                 <p className="text-sm text-taupe">
                   Quick responses available

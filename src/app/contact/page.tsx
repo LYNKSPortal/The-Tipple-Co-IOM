@@ -265,7 +265,7 @@ export default function Contact() {
                       <button
                         type="button"
                         className="btn-outline flex-1 text-lg py-4"
-                        onClick={() => window.location.href = 'tel:+441624000000'}
+                        onClick={() => window.location.href = 'tel:+447624369087'}
                       >
                         Call Us Instead
                       </button>
@@ -293,8 +293,8 @@ export default function Contact() {
                           Phone
                         </h3>
                         <p className="text-taupe mb-2">
-                          <a href="tel:+441624000000" className="hover:text-gold transition-colors">
-                            +44 1624 000000
+                          <a href="tel:+447624369087" className="hover:text-gold transition-colors">
+                            07624 369087
                           </a>
                         </p>
                         <p className="text-sm text-taupe">
