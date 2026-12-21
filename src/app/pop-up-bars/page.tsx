@@ -3,6 +3,7 @@ import Link from 'next/link'
 export default function PopUpBars() {
   const bars = [
     {
+      id: 'wooden-bars',
       name: 'Wooden Bars',
       description: 'Beautifully crafted wooden pop-up bars that bring warmth and character to any setting. Perfect for weddings, private parties, and events where a classic, rustic look fits the occasion.',
       features: [
@@ -13,6 +14,7 @@ export default function PopUpBars() {
       ]
     },
     {
+      id: 'white-led-bars',
       name: 'White LED Bars',
       description: 'Sleek white LED pop-up bars with a clean, modern look and atmospheric lighting. Ideal for corporate events, evening receptions, and contemporary celebrations.',
       features: [
@@ -51,7 +53,7 @@ export default function PopUpBars() {
           <div className="max-w-5xl mx-auto">
             <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
               {bars.map((bar) => (
-                <div key={bar.name} className="elegant-card h-full hover:shadow-2xl transition-all duration-300">
+                <div key={bar.name} id={bar.id} className="elegant-card h-full hover:shadow-2xl transition-all duration-300 scroll-mt-32">
                   <h3 className="font-serif text-2xl font-bold text-primary-brown mb-4">
                     {bar.name}
                   </h3>

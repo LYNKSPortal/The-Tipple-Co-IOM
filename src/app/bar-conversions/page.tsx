@@ -84,7 +84,7 @@ export default function BarConversions() {
           <div className="grid grid-cols-1 lg:grid-cols-3 gap-8">
             {bars.map((bar) => (
               <div key={bar.id} className="group">
-                <div className="elegant-card h-full hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-1">
+                <div id={bar.id} className="elegant-card h-full hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-1 scroll-mt-32">
                   <div className="aspect-square rounded-t-2xl overflow-hidden relative border-2" style={{ borderColor: '#b8a48a' }}>
                     {bar.image ? (
                       <img

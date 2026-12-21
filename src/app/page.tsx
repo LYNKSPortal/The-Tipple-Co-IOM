@@ -65,7 +65,7 @@ export default function Home() {
                 <h3 className="font-serif text-xl font-semibold text-primary-brown mb-2">
                   Premium Service
                 </h3>
-                <p className="text-taupe">Over 30+ years experience, with professional and enthusiastic staff to make your event exactly what you need</p>
+                <p className="text-taupe">Over 30 years of experience, with professional and enthusiastic staff dedicated to making your event exactly what you envision</p>
               </div>
               <div className="text-center">
                 <div className="w-16 h-16 bg-gold rounded-full flex items-center justify-center mx-auto mb-4">
@@ -87,7 +87,7 @@ export default function Home() {
                 <h3 className="font-serif text-xl font-semibold text-primary-brown mb-2">
                   Bespoke Packages
                 </h3>
-                <p className="text-taupe">Hand tailored for any event — weddings, corporate events and private parties</p>
+                <p className="text-taupe">Individually tailored packages for weddings, corporate events and private parties</p>
               </div>
             </div>
           </div>
