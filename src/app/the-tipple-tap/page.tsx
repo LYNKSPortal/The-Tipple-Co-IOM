@@ -16,21 +16,15 @@ export default function TheTippleTap() {
   const packages = [
     {
       name: 'Prosecco Package',
-      description: 'Premium prosecco service with glassware and garnishes',
-      duration: '4 hours',
-      guests: 'Up to 100 guests'
+      description: 'Premium prosecco service with glassware and garnishes'
     },
     {
       name: 'Full Drinks Package',
-      description: 'Prosecco, beers, ciders, and basic cocktail service',
-      duration: '4 hours',
-      guests: 'Up to 150 guests'
+      description: 'Prosecco, beers, ciders, and basic cocktail service'
     },
     {
       name: 'Luxury Cocktail Package',
-      description: 'Full bar service with premium cocktails and mixologist',
-      duration: '5 hours',
-      guests: 'Up to 200 guests'
+      description: 'Full bar service with premium cocktails and mixologist'
     }
   ]
 
@@ -63,7 +57,7 @@ export default function TheTippleTap() {
               </p>
               <div className="flex flex-col sm:flex-row gap-4">
                 <a href="/contact" className="btn-primary px-8 py-4 text-center">Book Now</a>
-                <a href="/packages" className="btn-outline px-8 py-4 text-center">View Packages</a>
+                <a href="/events" className="btn-outline px-8 py-4 text-center">View Events</a>
               </div>
             </div>
           </div>
@@ -137,9 +131,8 @@ export default function TheTippleTap() {
                   <h3 className="font-serif text-xl font-semibold text-primary-brown mb-3">{pkg.name}</h3>
                   <p className="text-taupe mb-4">{pkg.description}</p>
                 </div>
-                <div className="border-t border-champagne pt-4 space-y-2 mb-6 mt-auto">
-                  <p className="text-sm text-primary-brown flex justify-between"><span className="font-semibold">Duration</span><span>{pkg.duration}</span></p>
-                  <p className="text-sm text-primary-brown flex justify-between"><span className="font-semibold">Capacity</span><span>{pkg.guests}</span></p>
+                <div className="border-t border-champagne pt-4 mb-6 mt-auto">
+                  <p className="text-sm text-taupe text-center">Tailored to your event and guest numbers</p>
                 </div>
                 <Link href="/contact" className="btn-outline text-center w-full">Enquire Now</Link>
               </div>
@@ -171,7 +164,7 @@ export default function TheTippleTap() {
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Link href="/contact" className="btn-secondary px-8 py-4">Book The Tipple Tap™</Link>
-              <Link href="/packages" className="bg-transparent border-2 border-soft-cream text-soft-cream px-8 py-4 rounded-full font-medium hover:bg-soft-cream hover:text-primary-brown transition-colors duration-300">View All Packages</Link>
+              <Link href="/events" className="bg-transparent border-2 border-soft-cream text-soft-cream px-8 py-4 rounded-full font-medium hover:bg-soft-cream hover:text-primary-brown transition-colors duration-300">View All Events</Link>
             </div>
           </div>
         </div>

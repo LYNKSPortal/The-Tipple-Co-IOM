@@ -16,7 +16,7 @@ export default function Terms() {
       title: '1. Introduction',
       content: `Welcome to The Tipple Co™. These Terms and Conditions govern the use of our mobile bar services and website. By booking our services or using our website, you agree to be bound by these terms.
 
-The Tipple Co™ is a trading name of [Company Name], registered in the Isle of Man. Our registered office is at [Address], Isle of Man, IM1 1AA.
+The Tipple Co™ is a trading name of The Tipple Co Limited, registered in the Isle of Man. Company Number: 139219C.
 
 We are fully licensed to provide mobile bar services across the Isle of Man and hold all necessary permits and insurance policies.`
     },
@@ -31,7 +31,7 @@ We are fully licensed to provide mobile bar services across the Isle of Man and 
 • Festivals and public events
 • Product launches and promotional events
 
-Our services include the provision of mobile bar units (The Tipple Tap™, The Tipple Truck™, The Tipple Tin™), professional bar staff, equipment, glassware, and related services as specified in your booking confirmation.
+Our services include the provision of mobile bar units (The Tipple Tap™, The Tipple Truck™, and Stable Tables), professional bar staff, equipment, glassware, and related services as specified in your booking confirmation.
 
 All services are provided in accordance with Isle of Man licensing laws and regulations.`
     },
@@ -46,51 +46,13 @@ All services are provided in accordance with Isle of Man licensing laws and regu
 4. Receive written confirmation of your booking
 5. Attend a consultation (if required) to finalize details
 
-A 25% non-refundable deposit is required to secure your booking. The remaining balance is due 14 days prior to your event date.
+Deposit and payment details will be discussed with you as part of your booking.
 
-Bookings are only confirmed upon receipt of deposit and written confirmation from The Tipple Co™.`
-    },
-    {
-      id: 'payment',
-      title: '4. Payment Terms',
-      content: `Payment Schedule:
-• 25% deposit due at time of booking
-• 75% final balance due 14 days before event date
-• Any additional services requested after booking must be paid for in advance
-
-Payment Methods:
-• Bank transfer (preferred)
-• Credit/debit card (subject to 2.5% processing fee)
-• Cash (by prior arrangement only)
-
-Late Payments:
-If final balance is not received by the due date, we reserve the right to cancel the booking. In such cases, the deposit is non-refundable and we may seek recovery of additional costs incurred.
-
-All prices are quoted in GBP and are inclusive of VAT where applicable.`
-    },
-    {
-      id: 'cancellation',
-      title: '5. Cancellation Policy',
-      content: `Client Cancellation:
-• More than 90 days notice: 50% refund of total cost
-• 60-90 days notice: 25% refund of total cost
-• 30-59 days notice: Deposit only (non-refundable)
-• Less than 30 days notice: No refund
-• Less than 7 days notice: Full payment required
-
-The Tipple Co™ Cancellation:
-In the unlikely event that we need to cancel your booking, we will:
-• Provide as much notice as possible
-• Offer a full refund of all payments made
-• Where possible, arrange alternative mobile bar services
-• Not be liable for any consequential losses or damages
-
-Force Majeure:
-We are not liable for cancellations due to circumstances beyond our control, including but not limited to extreme weather, natural disasters, government restrictions, or pandemic-related regulations.`
+Bookings are only confirmed upon written confirmation from The Tipple Co™.`
     },
     {
       id: 'client-responsibilities',
-      title: '6. Client Responsibilities',
+      title: '4. Client Responsibilities',
       content: `As the client, you are responsible for:
 
 • Providing accurate event details including date, time, location, and guest numbers
@@ -107,7 +69,7 @@ You must indemnify The Tipple Co™ against any claims, damages, or losses arisi
     },
     {
       id: 'alcohol-service',
-      title: '7. Alcohol Service',
+      title: '5. Alcohol Service',
       content: `Alcohol service will be provided in strict accordance with Isle of Man licensing laws:
 
 • We will not serve alcohol to persons under 18 years of age
@@ -122,10 +84,10 @@ The Tipple Co™ accepts no responsibility for alcohol-related incidents followi
     },
     {
       id: 'insurance',
-      title: '8. Insurance and Liability',
+      title: '6. Insurance and Liability',
       content: `The Tipple Co™ maintains comprehensive insurance coverage including:
 
-• Public Liability Insurance (£5,000,000)
+• Public Liability Insurance
 • Employer's Liability Insurance
 • Product Liability Insurance
 • Professional Indemnity Insurance
@@ -142,7 +104,7 @@ Clients are advised to arrange their own event insurance to cover unforeseen cir
     },
     {
       id: 'health-safety',
-      title: '9. Health and Safety',
+      title: '7. Health and Safety',
       content: `The Tipple Co™ is committed to maintaining high health and safety standards:
 
 • All staff hold relevant food and safety certifications
@@ -161,7 +123,7 @@ We reserve the right to refuse or cease service if health and safety conditions 
     },
     {
       id: 'complaints',
-      title: '10. Complaints Procedure',
+      title: '8. Complaints Procedure',
       content: `If you have any complaints about our services:
 
 1. Contact us immediately at the event so we can address issues promptly
@@ -175,12 +137,12 @@ We are committed to resolving complaints fairly and efficiently. In the unlikely
     },
     {
       id: 'intellectual-property',
-      title: '11. Intellectual Property',
+      title: '9. Intellectual Property',
       content: `All intellectual property rights in The Tipple Co™ branding, logos, designs, and materials belong exclusively to The Tipple Co™.
 
 This includes but is not limited to:
 • The Tipple Co™ name and logo
-• The Tipple Tap™, The Tipple Truck™, and The Tipple Tin™ names and designs
+• The Tipple Tap™, The Tipple Truck™, and Stable Tables names and designs
 • Website content and imagery
 • Marketing materials and designs
 • Operational methods and processes
@@ -191,7 +153,7 @@ All photography and videography taken by The Tipple Co™ at events may be used 
     },
     {
       id: 'data-protection',
-      title: '12. Data Protection',
+      title: '10. Data Protection',
       content: `The Tipple Co™ is committed to protecting your privacy and personal data:
 
 • We collect only necessary information for service provision
@@ -210,7 +172,7 @@ For full details of our data protection practices, please request our Privacy Po
     },
     {
       id: 'terms-variations',
-      title: '13. Variations to Terms',
+      title: '11. Variations to Terms',
       content: `The Tipple Co™ reserves the right to update these Terms and Conditions periodically.
 
 Changes will be:
@@ -227,7 +189,7 @@ Previous versions are available upon request.`
     },
     {
       id: 'governing-law',
-      title: '14. Governing Law and Jurisdiction',
+      title: '12. Governing Law and Jurisdiction',
       content: `These Terms and Conditions are governed by and construed in accordance with the laws of the Isle of Man.
 
 Any disputes arising from these terms or our services shall be subject to the exclusive jurisdiction of the Isle of Man courts.
@@ -238,23 +200,16 @@ If any part of these terms is found to be unenforceable, the remaining parts wil
     },
     {
       id: 'contact',
-      title: '15. Contact Information',
+      title: '13. Contact Information',
       content: `For any questions regarding these Terms and Conditions, please contact:
 
-The Tipple Co™
-[Address]
+The Tipple Co Limited
+Company Number: 139219C
 Isle of Man
-IM1 1AA
 
 Email: hello@thetippleco.im
 Phone: 07624 369087
-Website: www.thetippleco.im
-
-Our normal business hours are Monday to Friday, 9am to 6pm. For urgent matters relating to upcoming events, please call our emergency contact number provided in your booking confirmation.
-
-Registered Company Number: [Number]
-VAT Registration Number: [Number]
-Licensing Authority: [Authority Name]`
+Website: www.thetippleco.im`
     }
   ]
 
@@ -397,7 +352,7 @@ Licensing Authority: [Authority Name]`
                   07624 369087
                 </p>
                 <p className="text-sm text-taupe">
-                  Mon-Fri 9am-6pm
+                  We're always happy to chat
                 </p>
               </div>
             </div>

@@ -10,16 +10,16 @@ export default function Home() {
           <div className="absolute inset-0 bg-gradient-to-br from-primary-brown/60 via-dark-espresso/40 to-primary-brown/50"></div>
         </div>
         <div className="relative z-10 text-center px-6 md:px-12 lg:px-16 max-w-4xl mx-auto">
-          <h1 className="font-serif text-4xl md:text-6xl lg:text-7xl font-bold text-soft-cream mb-6 animate-fade-in">
-            Mobile Bars, Memorable Moments
-          </h1>
-          <p className="text-champagne mb-8 leading-relaxed animate-slide-up max-w-3xl mx-auto text-base md:text-[17px] lg:text-[18px]">
-            The Tipple Co™ brings beautifully converted mobile bars, professional drinks service, 
-            and unforgettable event experiences to weddings, private parties, corporate events, 
-            and celebrations across the Isle of Man.
+          <img
+            src="/images/logo-written-light.png"
+            alt="The Tipple Co.™"
+            className="w-full max-w-lg mx-auto h-auto mb-6 animate-fade-in"
+          />
+          <p className="font-serif italic text-2xl md:text-3xl text-champagne mb-8 animate-slide-up">
+            Exceptional by Intention.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center animate-slide-up">
-            <Link href="/our-bars" className="btn-primary px-8 py-4">
+            <Link href="/bar-conversions" className="btn-primary px-8 py-4">
               Explore Our Bars
             </Link>
             <Link href="/contact" className="border-2 border-soft-cream text-soft-cream px-8 py-4 rounded-full font-medium hover:bg-soft-cream hover:text-primary-brown transition-colors duration-300">
@@ -40,10 +40,20 @@ export default function Home() {
             <h2 className="font-serif text-3xl md:text-4xl font-bold text-primary-brown mb-6">
               Welcome to The Tipple Co™
             </h2>
-            <p className="text-lg text-taupe leading-relaxed mb-8">
-              We started to think outside the box, so you can drink outside the box. 
-              Our beautifully converted mobile bars bring style, sophistication, and 
-              exceptional service to your special occasions across the Isle of Man.
+            <p className="text-lg text-taupe leading-relaxed mb-6">
+              We are event specialists bringing together bespoke pop-up bars, beautifully converted
+              mobile bars, bar conversions, venue concepts and a growing collection of products.
+              From tailored bar experiences and event services to creating distinctive spaces of
+              our own, we combine creativity, expertise and attention to detail to bring every
+              idea to life.
+            </p>
+            <p className="text-lg text-taupe leading-relaxed mb-6">
+              With exciting plans taking shape and something new on the horizon, we're looking
+              forward to bringing even more to the Isle of Man. Whether it's a private celebration,
+              a corporate event or something a little closer to home, this is just the beginning.
+            </p>
+            <p className="font-serif italic text-xl text-primary-brown mb-8">
+              The Tipple Co.™ — Exceptional by Intention.
             </p>
             <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mt-12">
               <div className="text-center">
@@ -55,7 +65,7 @@ export default function Home() {
                 <h3 className="font-serif text-xl font-semibold text-primary-brown mb-2">
                   Premium Service
                 </h3>
-                <p className="text-taupe">Professional, experienced staff dedicated to your event</p>
+                <p className="text-taupe">Over 30+ years experience, with professional and enthusiastic staff to make your event exactly what you need</p>
               </div>
               <div className="text-center">
                 <div className="w-16 h-16 bg-gold rounded-full flex items-center justify-center mx-auto mb-4">
@@ -66,7 +76,7 @@ export default function Home() {
                 <h3 className="font-serif text-xl font-semibold text-primary-brown mb-2">
                   Unique Bars
                 </h3>
-                <p className="text-taupe">Distinctive mobile bars that make your event memorable</p>
+                <p className="text-taupe">Distinctive pop-up bars and bar conversions that make your event unforgettable</p>
               </div>
               <div className="text-center">
                 <div className="w-16 h-16 bg-gold rounded-full flex items-center justify-center mx-auto mb-4">
@@ -77,7 +87,7 @@ export default function Home() {
                 <h3 className="font-serif text-xl font-semibold text-primary-brown mb-2">
                   Bespoke Packages
                 </h3>
-                <p className="text-taupe">Tailored solutions for weddings, corporate events, and private parties</p>
+                <p className="text-taupe">Hand tailored for any event — weddings, corporate events and private parties</p>
               </div>
             </div>
           </div>
@@ -89,94 +99,139 @@ export default function Home() {
         <div className="container">
           <div className="text-center mb-12">
             <h2 className="font-serif text-3xl md:text-4xl font-bold text-primary-brown mb-4">
-              Our Mobile Bars
+              What We Do
             </h2>
             <p className="text-lg text-taupe max-w-2xl mx-auto">
-              Each of our mobile bars has its own unique character, perfect for different types of events and celebrations.
+              From bespoke pop-up bars to beautifully converted mobile bars — and more on the horizon.
             </p>
           </div>
-          
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+            {/* Pop Up Bars */}
+            <div className="elegant-card group hover:shadow-xl transition-all duration-300">
+              <div className="aspect-square rounded-xl mb-6 overflow-hidden border-2 bg-gradient-to-br from-champagne to-taupe flex items-center justify-center" style={{ borderColor: '#b8a48a' }}>
+                <img src="/images/logo-written-dark.png" alt="" className="w-3/4 opacity-40" />
+              </div>
+              <h3 className="font-serif text-2xl font-bold text-primary-brown mb-3">
+                Pop Up Bars
+              </h3>
+              <p className="text-taupe mb-4">
+                Beautiful, flexible pop-up bars — handcrafted wooden bars and sleek white LED bars —
+                that can be set up almost anywhere.
+              </p>
+              <div className="flex flex-wrap gap-2 mb-6">
+                <span className="text-xs bg-champagne text-primary-brown px-3 py-1 rounded-full">
+                  Wooden Bars
+                </span>
+                <span className="text-xs bg-champagne text-primary-brown px-3 py-1 rounded-full">
+                  White LED Bars
+                </span>
+              </div>
+              <Link href="/pop-up-bars" className="btn-outline w-full text-center block">
+                Learn More
+              </Link>
+            </div>
+
             {/* The Tipple Tap */}
             <div className="elegant-card group hover:shadow-xl transition-all duration-300">
-              <div className="aspect-square rounded-xl mb-6 overflow-hidden border-2" style={{ borderColor: '#b8a48a' }}>
+              <div className="aspect-square rounded-xl mb-6 overflow-hidden relative border-2" style={{ borderColor: '#b8a48a' }}>
                 <img src="/the-tipple-tap.jpg" alt="The Tipple Tap™" className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
+                <div className="absolute inset-0 bg-primary-brown/50 flex items-center justify-center">
+                  <span className="text-soft-cream font-serif text-lg font-bold tracking-wide text-center px-4">Currently Being Renovated</span>
+                </div>
               </div>
               <h3 className="font-serif text-2xl font-bold text-primary-brown mb-3">
                 The Tipple Tap™
               </h3>
               <p className="text-taupe mb-4">
-                A beautifully restored Piaggio Ape prosecco van, imported from the Amalfi Coast. 
-                Perfect for weddings and elegant outdoor celebrations.
+                Our beautifully restored Piaggio Ape prosecco van, imported from the Amalfi Coast,
+                is currently being renovated. Perfect for weddings and elegant outdoor celebrations.
               </p>
               <div className="flex flex-wrap gap-2 mb-6">
                 <span className="text-xs bg-champagne text-primary-brown px-3 py-1 rounded-full">
                   Prosecco
                 </span>
                 <span className="text-xs bg-champagne text-primary-brown px-3 py-1 rounded-full">
-                  Cocktails
-                </span>
-                <span className="text-xs bg-champagne text-primary-brown px-3 py-1 rounded-full">
                   Weddings
                 </span>
               </div>
-              <Link href="/the-tipple-tap" className="btn-outline w-full text-center">
+              <Link href="/the-tipple-tap" className="btn-outline w-full text-center block">
                 Learn More
               </Link>
             </div>
 
             {/* The Tipple Truck */}
             <div className="elegant-card group hover:shadow-xl transition-all duration-300">
-              <div className="aspect-square rounded-xl mb-6 overflow-hidden border-2" style={{ borderColor: '#b8a48a' }}>
+              <div className="aspect-square rounded-xl mb-6 overflow-hidden relative border-2" style={{ borderColor: '#b8a48a' }}>
                 <img src="/the-tipple-truck.jpg" alt="The Tipple Truck™" className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
+                <div className="absolute inset-0 bg-primary-brown/50 flex items-center justify-center">
+                  <span className="text-soft-cream font-serif text-lg font-bold tracking-wide text-center px-4">Coming Soon — Summer 2027</span>
+                </div>
               </div>
               <h3 className="font-serif text-2xl font-bold text-primary-brown mb-3">
                 The Tipple Truck™
               </h3>
               <p className="text-taupe mb-4">
-                A travelling speakeasy experience with botanical garden styling, Chesterfield seating, 
-                and a statement flower wall. Perfect for larger events.
+                A travelling speakeasy experience with botanical garden styling, Chesterfield seating,
+                and a statement flower wall. Launching summer 2027.
               </p>
               <div className="flex flex-wrap gap-2 mb-6">
                 <span className="text-xs bg-champagne text-primary-brown px-3 py-1 rounded-full">
                   Full Bar
                 </span>
                 <span className="text-xs bg-champagne text-primary-brown px-3 py-1 rounded-full">
-                  Corporate
-                </span>
-                <span className="text-xs bg-champagne text-primary-brown px-3 py-1 rounded-full">
                   Festivals
                 </span>
               </div>
-              <Link href="/the-tipple-truck" className="btn-outline w-full text-center">
-                Learn More
+              <Link href="/the-tipple-truck" className="btn-outline w-full text-center block">
+                Register Interest
               </Link>
             </div>
 
-            {/* The Tipple Tin */}
+            {/* Stable Tables */}
             <div className="elegant-card group hover:shadow-xl transition-all duration-300">
-              <div className="aspect-square rounded-xl mb-6 overflow-hidden relative border-2" style={{ borderColor: '#b8a48a' }}>
-                <img src="/the-tipple-tin.jpg" alt="The Tipple Tin™" className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
+              <div className="aspect-square rounded-xl mb-6 overflow-hidden relative border-2 bg-gradient-to-br from-champagne to-taupe flex items-center justify-center" style={{ borderColor: '#b8a48a' }}>
+                <img src="/images/logo-written-dark.png" alt="" className="w-3/4 opacity-40" />
                 <div className="absolute inset-0 bg-primary-brown/50 flex items-center justify-center">
                   <span className="text-soft-cream font-serif text-lg font-bold tracking-wide">Coming Soon</span>
                 </div>
               </div>
               <h3 className="font-serif text-2xl font-bold text-primary-brown mb-3">
-                The Tipple Tin™
+                Stable Tables
               </h3>
               <p className="text-taupe mb-4">
-                Coming soon! Another unique bar concept currently being prepared by The Tipple Co™. 
-                Register your interest to be the first to know.
+                A converted horse box bar with rustic character and plenty of charm — coming soon.
               </p>
               <div className="flex flex-wrap gap-2 mb-6">
                 <span className="text-xs bg-champagne text-primary-brown px-3 py-1 rounded-full">
-                  Coming Soon
+                  Horse Box
                 </span>
                 <span className="text-xs bg-champagne text-primary-brown px-3 py-1 rounded-full">
                   New Concept
                 </span>
               </div>
-              <Link href="/the-tipple-tin" className="btn-outline w-full text-center">
+              <Link href="/contact" className="btn-outline w-full text-center block">
+                Register Interest
+              </Link>
+            </div>
+
+            {/* Venue */}
+            <div className="elegant-card group hover:shadow-xl transition-all duration-300">
+              <div className="aspect-square rounded-xl mb-6 overflow-hidden relative border-2" style={{ borderColor: '#b8a48a' }}>
+                <img src="/images/venue-coming-soon.png" alt="The Tipple Co.™ Venue" className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
+              </div>
+              <h3 className="font-serif text-2xl font-bold text-primary-brown mb-3">
+                A Tipple Venue
+              </h3>
+              <p className="text-taupe mb-4">
+                New doors. New experiences. Something special is taking shape behind the scenes — coming soon.
+              </p>
+              <div className="flex flex-wrap gap-2 mb-6">
+                <span className="text-xs bg-champagne text-primary-brown px-3 py-1 rounded-full">
+                  Coming Soon
+                </span>
+              </div>
+              <Link href="/venues" className="btn-outline w-full text-center block">
                 Register Interest
               </Link>
             </div>
@@ -200,7 +255,7 @@ export default function Home() {
                 </div>
                 <div>
                   <h3 className="font-serif text-xl font-semibold text-primary-brown mb-2">
-                    20+ Years Experience
+                    30+ Years Experience
                   </h3>
                   <p className="text-taupe">
                     Our management team has extensive hospitality experience from the Isle of Man's top venues.

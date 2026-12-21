@@ -9,7 +9,7 @@ export default function FAQs() {
   const faqs = [
     {
       question: 'Is there a minimum or maximum number of guests?',
-      answer: 'We don\'t have strict minimum or maximum guest numbers. The Tipple Tap™ is ideal for up to 100 guests, while The Tipple Truck™ can accommodate up to 500 guests. For smaller intimate events, we can adjust our service accordingly. We\'ll recommend the best bar based on your guest count and event type.'
+      answer: 'No — there\'s no minimum or maximum number of guests. Whether it\'s an intimate gathering or a large celebration, we\'ll recommend the best setup based on your guest count and event type.'
     },
     {
       question: 'Are you licensed?',
@@ -21,11 +21,11 @@ export default function FAQs() {
     },
     {
       question: 'How flexible are your service times and packages?',
-      answer: 'We\'re very flexible! Standard packages include 4-6 hours of service, but we can extend this to suit your event. We can arrive early for setup and stay later for cleanup. Packages can be customized with additional services, upgraded glassware, special themes, and specific drink selections.'
+      answer: 'We\'re very flexible! Service times are worked around your event — we can arrive early for setup and stay later for cleanup. Packages can be customized with additional services, upgraded glassware, special themes, and specific drink selections.'
     },
     {
       question: 'Do you provide glassware and condiments?',
-      answer: 'Yes, all our packages include appropriate glassware for the drinks being served. We provide everything needed - glasses, ice, garnishes, napkins, and straws. For premium events, we offer upgraded crystal glassware and bespoke garnish options.'
+      answer: 'Yes, all our packages include appropriate glassware for the drinks being served. We provide everything needed - glasses, ice, garnishes, napkins, and straws. For premium events, we offer upgraded glassware and bespoke garnish options.'
     },
     {
       question: 'Can you operate indoors?',
@@ -37,7 +37,7 @@ export default function FAQs() {
     },
     {
       question: 'How do I book?',
-      answer: 'Booking is simple! Contact us with your event details, and we\'ll provide a detailed quote. Once you\'re happy with the proposal, we require a 25% deposit to secure your date. The remaining balance is due 14 days before your event. We\'ll then schedule a consultation to finalize all details.'
+      answer: 'Booking is simple! Contact us with your event details, and we\'ll provide a detailed quote. Once you\'re happy with the proposal, we\'ll talk you through the booking details when we meet and schedule a consultation to finalize everything.'
     },
     {
       question: 'What areas do you cover?',
@@ -50,10 +50,6 @@ export default function FAQs() {
     {
       question: 'How early do you arrive for setup?',
       answer: 'We typically arrive 1-2 hours before your event start time for setup, depending on the bar and complexity of the setup. This ensures everything is perfect and ready to go when your first guests arrive.'
-    },
-    {
-      question: 'Do you offer tasting sessions?',
-      answer: 'Yes, for weddings and large corporate events, we offer tasting sessions where you can sample our cocktails and discuss your preferences. This helps us tailor the drink menu to your specific tastes and event theme.'
     }
   ]
 
@@ -179,7 +175,7 @@ export default function FAQs() {
                   Licensing, insurance, and compliance information
                 </p>
                 <div className="space-y-2 text-left">
-                  {faqs.filter((_, i) => [1, 2, 3, 4, 11].includes(i)).map((faq, index) => (
+                  {faqs.filter((_, i) => [1, 2, 3, 4].includes(i)).map((faq, index) => (
                     <p key={index} className="text-sm text-taupe">• {faq.question}</p>
                   ))}
                 </div>
@@ -232,10 +228,10 @@ export default function FAQs() {
                   07624 369087
                 </p>
                 <p className="text-sm text-taupe">
-                  Mon-Fri 9am-6pm
+                  We're always happy to chat
                 </p>
               </div>
-              
+
               <div className="text-center">
                 <div className="w-16 h-16 bg-gold rounded-full flex items-center justify-center mx-auto mb-4">
                   <svg className="w-8 h-8 text-soft-cream" fill="currentColor" viewBox="0 0 24 24">
@@ -258,8 +254,8 @@ export default function FAQs() {
               <Link href="/contact" className="btn-primary px-8 py-4">
                 Send Enquiry
               </Link>
-              <Link href="/packages" className="btn-outline px-8 py-4">
-                View Packages
+              <Link href="/events" className="btn-outline px-8 py-4">
+                View Events
               </Link>
             </div>
           </div>

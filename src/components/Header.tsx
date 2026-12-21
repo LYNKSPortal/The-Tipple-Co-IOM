@@ -7,10 +7,12 @@ const Header = () => {
   const [isMenuOpen, setIsMenuOpen] = useState(false)
 
   const navigation = [
-    { name: 'Homepage', href: '/' },
-    { name: 'About Us', href: '/about' },
-    { name: 'Our Bars', href: '/our-bars' },
-    { name: 'Our Packages', href: '/packages' },
+    { name: 'Home', href: '/' },
+    { name: 'Events', href: '/events' },
+    { name: 'Pop Up Bars', href: '/pop-up-bars' },
+    { name: 'Bar Conversions', href: '/bar-conversions' },
+    { name: 'Venues', href: '/venues' },
+    { name: 'Products', href: '/products' },
     { name: 'FAQs', href: '/faqs' },
     { name: 'Contact Us', href: '/contact' },
   ]
@@ -21,10 +23,10 @@ const Header = () => {
         <div className="flex items-center justify-between h-20 md:h-24">
           {/* Logo */}
           <Link href="/" className="flex items-center">
-            <img 
-              src="/logo.png" 
-              alt="The Tipple Co™ Logo" 
-              className="w-[300px] h-auto object-contain"
+            <img
+              src="/images/logo-written-dark.png"
+              alt="The Tipple Co.™"
+              className="h-14 md:h-16 w-auto object-contain"
             />
           </Link>
 

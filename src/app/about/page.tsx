@@ -232,7 +232,7 @@ export default function About() {
               <Link href="/contact" className="btn-secondary px-8 py-4">
                 Get in Touch
               </Link>
-              <Link href="/our-bars" className="bg-transparent border-2 border-soft-cream text-soft-cream px-8 py-4 rounded-full font-medium hover:bg-soft-cream hover:text-primary-brown transition-colors duration-300">
+              <Link href="/bar-conversions" className="bg-transparent border-2 border-soft-cream text-soft-cream px-8 py-4 rounded-full font-medium hover:bg-soft-cream hover:text-primary-brown transition-colors duration-300">
                 Explore Our Bars
               </Link>
             </div>

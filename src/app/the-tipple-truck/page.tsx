@@ -13,43 +13,18 @@ export default function TheTippleTruck() {
     'Comprehensive glassware and bar equipment'
   ]
 
-  const drinkMenu = [
-    {
-      category: 'Cocktails',
-      items: ['Classic G&T', 'Aperol Spritz', 'French 75', 'Old Fashioned', 'Mojito', 'Cosmopolitan']
-    },
-    {
-      category: 'Wines & Bubbles',
-      items: ['Prosecco', 'Champagne', 'Red Wine Selection', 'White Wine Selection', 'Rosé']
-    },
-    {
-      category: 'Beers & Ciders',
-      items: ['Craft Beers', 'Premium Lager', 'Local Isle of Man Beers', 'Traditional Ciders']
-    },
-    {
-      category: 'Soft Drinks',
-      items: ['Artisanal Mixers', 'Fresh Juices', 'Premium Sodas', 'Mocktail Options']
-    }
-  ]
-
   const packages = [
     {
       name: 'Standard Bar Package',
-      description: 'Full bar service with standard drink selection',
-      duration: '4 hours',
-      guests: 'Up to 200 guests'
+      description: 'Full bar service with standard drink selection'
     },
     {
       name: 'Premium Cocktail Package',
-      description: 'Enhanced cocktail menu with premium spirits',
-      duration: '5 hours',
-      guests: 'Up to 300 guests'
+      description: 'Enhanced cocktail menu with premium spirits'
     },
     {
       name: 'Luxury Speakeasy Package',
-      description: 'Full premium bar with craft cocktails and VIP service',
-      duration: '6 hours',
-      guests: 'Up to 500 guests'
+      description: 'Full premium bar with craft cocktails and VIP service'
     }
   ]
 
@@ -79,7 +54,7 @@ export default function TheTippleTruck() {
               </p>
               <div className="flex flex-col sm:flex-row gap-4">
                 <Link href="/contact" className="btn-secondary px-8 py-4 text-center">Book Now</Link>
-                <Link href="/packages" className="bg-transparent border-2 border-soft-cream text-soft-cream px-8 py-4 rounded-full font-medium hover:bg-soft-cream hover:text-primary-brown transition-colors duration-300 text-center">View Packages</Link>
+                <Link href="/events" className="bg-transparent border-2 border-soft-cream text-soft-cream px-8 py-4 rounded-full font-medium hover:bg-soft-cream hover:text-primary-brown transition-colors duration-300 text-center">View Events</Link>
               </div>
             </div>
           </div>
@@ -116,26 +91,25 @@ export default function TheTippleTruck() {
         <div className="mx-auto px-6 md:px-12 lg:px-16" style={{ maxWidth: '1350px' }}>
           <div className="w-full">
             <h2 className="font-serif text-3xl md:text-4xl font-bold text-primary-brown text-center mb-4">
-              Premium Drink Menu
+              Bespoke Drinks Menus
             </h2>
-            <p className="text-taupe text-center mb-12 text-base md:text-[17px]">A comprehensive selection crafted to impress every guest</p>
-            
-            <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
-              {drinkMenu.map((category, index) => (
-                <div key={index} className="elegant-card">
-                  <h3 className="font-serif text-xl font-semibold text-primary-brown mb-4 pb-3 border-b border-champagne">
-                    {category.category}
-                  </h3>
-                  <ul className="space-y-2">
-                    {category.items.map((item, itemIndex) => (
-                      <li key={itemIndex} className="flex items-center space-x-2">
-                        <div className="w-2 h-2 bg-gold rounded-full"></div>
-                        <span className="text-taupe">{item}</span>
-                      </li>
-                    ))}
-                  </ul>
-                </div>
-              ))}
+            <p className="text-taupe text-center mb-12 text-base md:text-[17px]">Crafted around your event and your guests</p>
+
+            <div className="max-w-3xl mx-auto">
+              <div className="elegant-card text-center">
+                <p className="text-taupe leading-relaxed mb-6">
+                  Every event is different, so we don't work from a fixed cocktail list. Instead,
+                  we create bespoke drinks menus tailored to your needs — from signature cocktails
+                  and premium spirits to wines, bubbles, beers, ciders and alcohol-free options.
+                </p>
+                <p className="text-taupe leading-relaxed mb-8">
+                  Tell us the style of your event, your favourite drinks, and any theme you have in
+                  mind, and we'll design a menu that's completely yours.
+                </p>
+                <Link href="/contact" className="btn-primary px-8 py-4">
+                  Start Planning Your Menu
+                </Link>
+              </div>
             </div>
           </div>
         </div>
@@ -204,9 +178,8 @@ export default function TheTippleTruck() {
                     <h3 className="font-serif text-xl font-semibold text-primary-brown mb-3">{pkg.name}</h3>
                     <p className="text-taupe mb-4">{pkg.description}</p>
                   </div>
-                  <div className="border-t border-champagne pt-4 space-y-2 mb-6 mt-auto">
-                    <p className="text-sm text-primary-brown flex justify-between"><span className="font-semibold">Duration</span><span>{pkg.duration}</span></p>
-                    <p className="text-sm text-primary-brown flex justify-between"><span className="font-semibold">Capacity</span><span>{pkg.guests}</span></p>
+                  <div className="border-t border-champagne pt-4 mb-6 mt-auto">
+                    <p className="text-sm text-taupe text-center">Tailored to your event and guest numbers</p>
                   </div>
                   <Link href="/contact" className="btn-outline text-center w-full">Enquire Now</Link>
                 </div>
@@ -239,7 +212,7 @@ export default function TheTippleTruck() {
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Link href="/contact" className="btn-secondary px-8 py-4">Book The Tipple Truck™</Link>
-              <Link href="/packages" className="bg-transparent border-2 border-soft-cream text-soft-cream px-8 py-4 rounded-full font-medium hover:bg-soft-cream hover:text-primary-brown transition-colors duration-300">View All Packages</Link>
+              <Link href="/events" className="bg-transparent border-2 border-soft-cream text-soft-cream px-8 py-4 rounded-full font-medium hover:bg-soft-cream hover:text-primary-brown transition-colors duration-300">View All Events</Link>
             </div>
           </div>
         </div>

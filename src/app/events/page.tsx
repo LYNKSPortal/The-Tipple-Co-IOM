@@ -1,23 +1,7 @@
 import Link from 'next/link'
 
-export default function Packages() {
+export default function Events() {
   const packages = [
-    {
-      id: 'dry-hire',
-      name: 'Dry Hire',
-      description: 'Perfect if you have your own drinks and just need the bar setup. Includes the mobile bar unit, basic equipment, and setup/takedown.',
-      features: [
-        'Mobile bar unit only',
-        'Basic bar equipment',
-        'Setup and takedown',
-        'No staff included',
-        '4-hour rental period',
-        'Delivery within Isle of Man'
-      ],
-      price: 'Starting from £500',
-      popular: false,
-      suitableFor: ['Experienced hosts', 'Small private events', 'Budget-conscious clients']
-    },
     {
       id: 'fully-staffed',
       name: 'Fully Staffed Bar',
@@ -27,10 +11,9 @@ export default function Packages() {
         'Professional bar staff',
         'Glassware and equipment',
         'Full bar service',
-        '4-hour service period',
+        'Flexible service period',
         'Basic cleanup included'
       ],
-      price: 'Starting from £800',
       popular: true,
       suitableFor: ['Weddings', 'Corporate events', 'Private parties']
     },
@@ -43,11 +26,10 @@ export default function Packages() {
         'Experienced wedding staff',
         'Premium glassware',
         'Decorative elements',
-        '6-hour service period',
+        'Flexible service period',
         'Comprehensive cleanup',
         'Wedding coordination'
       ],
-      price: 'Starting from £1,500',
       popular: false,
       suitableFor: ['Weddings', 'Civil partnerships', 'Anniversary celebrations']
     },
@@ -64,7 +46,6 @@ export default function Packages() {
         'Event coordination',
         'Post-event reporting'
       ],
-      price: 'POA',
       popular: false,
       suitableFor: ['Corporate events', 'Product launches', 'Business functions']
     },
@@ -81,7 +62,6 @@ export default function Packages() {
         'Full event planning',
         'Premium add-ons available'
       ],
-      price: 'POA',
       popular: false,
       suitableFor: ['Festivals', 'Large events', 'Unique celebrations']
     }
@@ -90,33 +70,23 @@ export default function Packages() {
   const addOns = [
     {
       name: 'Premium Cocktail Service',
-      description: 'Expert mixologist and premium cocktail menu',
-      price: 'From £300'
+      description: 'Expert mixologist and premium cocktail menu'
     },
     {
       name: 'Extended Hours',
-      description: 'Additional service hours beyond standard package',
-      price: 'From £100/hour'
+      description: 'Additional service hours beyond standard package'
     },
     {
       name: 'Glassware Upgrade',
-      description: 'Premium crystal glassware for luxury events',
-      price: 'From £150'
+      description: 'Premium glassware for luxury events'
     },
     {
       name: 'Floral Decorations',
-      description: 'Custom floral arrangements to match your theme',
-      price: 'From £200'
+      description: 'Custom floral arrangements to match your theme'
     },
     {
       name: 'Lighting Package',
-      description: 'Professional lighting and ambient effects',
-      price: 'From £250'
-    },
-    {
-      name: 'Photo Booth Setup',
-      description: 'Dedicated photo area with props',
-      price: 'From £400'
+      description: 'Professional lighting and ambient effects'
     }
   ]
 
@@ -127,15 +97,15 @@ export default function Packages() {
         <div className="container">
           <div className="max-w-4xl mx-auto text-center">
             <h1 className="font-serif text-4xl md:text-6xl font-bold text-primary-brown mb-6">
-              Event Packages
+              Events
             </h1>
             <p className="text-taupe leading-relaxed max-w-3xl mx-auto text-base md:text-[17px] lg:text-[18px]">
-              Every event is different, so our packages can be tailored around your guest numbers, 
+              Every event is different, so our services can be tailored around your guest numbers,
               venue, timings, and drinks preferences. Find the perfect solution for your celebration.
             </p>
           </div>
         </div>
-        
+
         {/* Decorative Elements */}
         <div className="absolute top-10 right-10 w-20 h-20 bg-gold/10 rounded-full"></div>
         <div className="absolute bottom-10 left-10 w-32 h-32 bg-champagne/20 rounded-full"></div>
@@ -145,7 +115,7 @@ export default function Packages() {
       <section className="section-padding">
         <div className="container">
           <div className="max-w-6xl mx-auto">
-            <div className="grid grid-cols-1 lg:grid-cols-2 xl:grid-cols-3 gap-8">
+            <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
               {packages.map((pkg) => (
                 <div key={pkg.id} className={`relative ${pkg.popular ? 'lg:scale-105' : ''}`}>
                   {pkg.popular && (
@@ -160,13 +130,12 @@ export default function Packages() {
                       <h3 className="font-serif text-2xl font-bold text-primary-brown mb-2">
                         {pkg.name}
                       </h3>
-                      <p className="text-gold font-semibold text-lg mb-4">{pkg.price}</p>
                     </div>
-                    
+
                     <p className="text-taupe mb-6 leading-relaxed">
                       {pkg.description}
                     </p>
-                    
+
                     <div className="mb-6">
                       <h4 className="font-semibold text-primary-brown mb-3">What's Included:</h4>
                       <ul className="space-y-2">
@@ -180,7 +149,7 @@ export default function Packages() {
                         ))}
                       </ul>
                     </div>
-                    
+
                     <div className="mb-6">
                       <h4 className="font-semibold text-primary-brown mb-2">Perfect For:</h4>
                       <div className="flex flex-wrap gap-2">
@@ -191,14 +160,14 @@ export default function Packages() {
                         ))}
                       </div>
                     </div>
-                    
-                    <Link 
-                      href="/contact" 
+
+                    <Link
+                      href="/contact"
                       className={`w-full text-center block py-3 rounded-full font-medium transition-colors duration-300 ${
                         pkg.popular ? 'btn-primary' : 'btn-outline'
                       }`}
                     >
-                      {pkg.price === 'POA' ? 'Get Quote' : 'Enquire Now'}
+                      Enquire Now
                     </Link>
                   </div>
                 </div>
@@ -218,15 +187,14 @@ export default function Packages() {
             <p className="text-center text-taupe mb-8 max-w-2xl mx-auto">
               Add these extras to any package to create the perfect experience for your event
             </p>
-            
+
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
               {addOns.map((addOn, index) => (
                 <div key={index} className="elegant-card text-center">
                   <h3 className="font-serif text-lg font-semibold text-primary-brown mb-2">
                     {addOn.name}
                   </h3>
-                  <p className="text-taupe text-sm mb-3">{addOn.description}</p>
-                  <p className="text-gold font-semibold">{addOn.price}</p>
+                  <p className="text-taupe text-sm">{addOn.description}</p>
                 </div>
               ))}
             </div>
@@ -241,7 +209,7 @@ export default function Packages() {
             <h2 className="font-serif text-3xl md:text-4xl font-bold text-primary-brown text-center mb-12">
               How It Works
             </h2>
-            
+
             <div className="grid grid-cols-1 md:grid-cols-4 gap-8">
               <div className="text-center">
                 <div className="w-16 h-16 bg-gold rounded-full flex items-center justify-center mx-auto mb-4">
@@ -254,7 +222,7 @@ export default function Packages() {
                   Contact us with your event details and requirements
                 </p>
               </div>
-              
+
               <div className="text-center">
                 <div className="w-16 h-16 bg-gold rounded-full flex items-center justify-center mx-auto mb-4">
                   <span className="text-soft-cream font-bold text-xl">2</span>
@@ -266,7 +234,7 @@ export default function Packages() {
                   We'll discuss your needs and recommend the perfect package
                 </p>
               </div>
-              
+
               <div className="text-center">
                 <div className="w-16 h-16 bg-gold rounded-full flex items-center justify-center mx-auto mb-4">
                   <span className="text-soft-cream font-bold text-xl">3</span>
@@ -278,7 +246,7 @@ export default function Packages() {
                   Receive a detailed quote and confirm your booking
                 </p>
               </div>
-              
+
               <div className="text-center">
                 <div className="w-16 h-16 bg-gold rounded-full flex items-center justify-center mx-auto mb-4">
                   <span className="text-soft-cream font-bold text-xl">4</span>
@@ -302,7 +270,7 @@ export default function Packages() {
             <h2 className="font-serif text-3xl md:text-4xl font-bold text-primary-brown text-center mb-12">
               Package Questions
             </h2>
-            
+
             <div className="space-y-6">
               {[
                 {
@@ -311,15 +279,15 @@ export default function Packages() {
                 },
                 {
                   question: 'What if my guest numbers change?',
-                  answer: 'We understand that guest numbers can change. We can adjust your package up to 7 days before the event, subject to availability.'
+                  answer: 'We understand that guest numbers can change. Just let us know as plans develop and we\'ll adjust your package accordingly.'
                 },
                 {
                   question: 'Do you provide the drinks?',
-                  answer: 'We can arrange drinks supply or you can provide your own. Our fully staffed packages typically include drinks provision at additional cost.'
+                  answer: 'We can arrange drinks supply or you can provide your own. We\'ll talk through the options with you when we plan your event.'
                 },
                 {
                   question: 'How far in advance should I book?',
-                  answer: 'We recommend booking at least 3-6 months in advance for weddings and 1-2 months for other events, especially during peak season.'
+                  answer: 'We recommend booking as early as possible, especially for weddings and peak-season events.'
                 }
               ].map((faq, index) => (
                 <div key={index} className="elegant-card">
@@ -339,17 +307,17 @@ export default function Packages() {
         <div className="container">
           <div className="text-center max-w-4xl mx-auto">
             <h2 className="font-serif text-3xl md:text-4xl font-bold text-soft-cream mb-6">
-              Ready to Find Your Perfect Package?
+              Ready to Plan Your Event?
             </h2>
             <p className="text-champagne mb-8 leading-relaxed text-base md:text-[17px] lg:text-[18px]">
-              Let's discuss your event requirements and create a tailored package 
-              that perfectly matches your vision and budget.
+              Let's discuss your event requirements and create a tailored package
+              that perfectly matches your vision.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Link href="/contact" className="btn-secondary px-8 py-4">
-                Get Custom Quote
+                Get in Touch
               </Link>
-              <Link href="/our-bars" className="bg-transparent border-2 border-soft-cream text-soft-cream px-8 py-4 rounded-full font-medium hover:bg-soft-cream hover:text-primary-brown transition-colors duration-300">
+              <Link href="/bar-conversions" className="bg-transparent border-2 border-soft-cream text-soft-cream px-8 py-4 rounded-full font-medium hover:bg-soft-cream hover:text-primary-brown transition-colors duration-300">
                 Explore Our Bars
               </Link>
             </div>
