@@ -8,6 +8,7 @@ const Header = () => {
   const [openDropdown, setOpenDropdown] = useState<string | null>(null)
 
   const navigation = [
+    { name: 'Home', href: '/' },
     { name: 'Events', href: '/events' },
     {
       name: 'Pop-Up Bars',
@@ -28,8 +29,8 @@ const Header = () => {
     },
     { name: 'Venues', href: '/venues' },
     { name: 'Products', href: '/products' },
-    { name: 'Contact Us', href: '/contact' },
     { name: 'FAQs', href: '/faqs' },
+    { name: 'Contact Us', href: '/contact' },
   ]
 
   return (
